@@ -50,21 +50,21 @@ My work combines **strong computer science fundamentals with modern development 
 
 # 🚀 Current Project
 
-## 🌾 AgroGuardian AI — Crop Disease Detection & Forecast System
+## 🌐 Bhasha-Bridge AI — Voice-First Vernacular Supplier Discovery Platform
 
-Developing an AI-powered agricultural platform that helps farmers **detect crop disease early and get accessible advisory support**, using **deep learning and location-based weather data**.
-
-### Key Features
-
-- 🍃 Crop disease detection from leaf images using deep learning
-- 🔍 Grad-CAM visual explanations for every diagnosis
-- 🌦️ Weather-based disease forecasting
-- 🗣️ Multilingual advisory and government scheme support
+Developing an AI-powered B2B procurement platform that helps MSMEs discover trusted regional suppliers through natural voice interactions, using multilingual speech recognition, NLP, and location-aware supplier recommendations.
+Key Features
+- 🎙️ Voice-based supplier discovery in Kannada, English, and Kanglish
+- 🧠 AI-powered procurement intent detection and entity extraction
+- 📍 Location-based supplier search and proximity matching
+- ⭐ Trust-aware supplier ranking using verification, ratings, and fulfillment history
+- 💬 Multilingual conversational procurement assistance
+- 🤝 Simplified supplier discovery and quotation requests
 
 ### Technology Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,cpp,react,flask,tensorflow,git,github,docker,aws,vscode"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,nextjs,react,flutter,typescript,tailwind,postgres,supabase,git,github,docker,vscode"/>
 </p>
 
 ---
@@ -130,7 +130,7 @@ Developing an AI-powered agricultural platform that helps farmers **detect crop 
 
 <p align="center">
 
-<a href="https://leetcode.com/u/VishalSK7/">
+<a href="https://leetcode.com/u/Susheel_S/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
@@ -142,15 +142,15 @@ Developing an AI-powered agricultural platform that helps farmers **detect crop 
 
 <p align="center">
 
-<a href="mailto:vishalshenoy35@gmail.com">
+<a href="mailto:susheelshivaswamy1489@gamil.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
 </a>
 
-<a href="https://github.com/vishalsk7">
+<a href="https://github.com/SusheelS13">
 <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://www.linkedin.com/in/vishal-shenoy-k/">
+<a href="https://www.linkedin.com/in/susheel-s-7a50113b2/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
@@ -163,5 +163,5 @@ Developing an AI-powered agricultural platform that helps farmers **detect crop 
 </p>
 
 <p align="center">
-⭐ From <b>Vishal Shenoy K</b>
+⭐ From <b>Susheel S</b>
 </p>
