@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/VISHALSK7/VISHALSK7/main/banner.png" width="100%" alt="Developer Banner"/>
 </p>
 
-<h1 align="center">Hi 👋, I'm Vishal Shenoy K</h1>
+<h1 align="center">Hi 👋, I'm Susheel S</h1>
 <h3 align="center">Computer Science Engineer • Software Developer • AI/ML Enthusiast</h3>
 
 <p align="center">
